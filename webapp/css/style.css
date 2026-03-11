@@ -1,0 +1,252 @@
+/* =========================
+   PAGE BACKGROUND (GRADIENT)
+========================= */
+
+.sapMPage {
+    background: linear-gradient(135deg,#eef2ff,#dbeafe,#f0f9ff);
+    min-height: 100vh;
+}
+
+
+/* =========================
+   HEADER STYLE
+========================= */
+
+.sapMBar {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+/* =========================
+   CREATE BUTTON
+========================= */
+
+.sapMBtn {
+    border-radius: 6px !important;
+    font-weight: 500;
+}
+
+.sapMBtnEmphasized {
+    background: linear-gradient(135deg,#4aa3df,#2f8ac7) !important;
+    border: none !important;
+    color: white !important;
+}
+
+.sapMBtnEmphasized:hover {
+    background: linear-gradient(135deg,#2f8ac7,#1d6fa5) !important;
+}
+
+
+/* =========================
+   TABLE CONTAINER
+========================= */
+
+.employeeTable {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.1);
+}
+
+
+/* =========================
+   TABLE HEADER
+========================= */
+
+.sapMListTblHeaderCell {
+    background-color: #f3f4f6 !important;
+    font-weight: 600;
+    color: #333;
+}
+
+
+/* =========================
+   TABLE ROW STYLE
+========================= */
+
+.sapMListTblRow:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+.sapMListTblRow:hover {
+    background-color: #eef6ff;
+    transition: 0.2s;
+}
+
+
+/* =========================
+   INPUT FIELDS
+========================= */
+
+.sapMInputBaseInner {
+    border-radius: 6px !important;
+    color: #000 !important;
+    background-color: #ffffff !important;
+}
+
+/* Fix readonly input (department field) */
+
+.sapMInputBaseReadonly .sapMInputBaseInner {
+    color: #000 !important;
+    background-color: #ffffff !important;
+}
+
+
+/* =========================
+   DIALOG STYLE
+========================= */
+
+.sapMDialog {
+    border-radius: 10px !important;
+}
+
+.sapMDialogSection {
+    padding: 20px;
+}
+
+
+/* =========================
+   BUTTON STYLES
+========================= */
+
+/* Save Button */
+
+.saveBtn {
+    background-color: #4aa3df;
+    color: white;
+    border-radius: 6px;
+}
+
+.saveBtn:hover {
+    background-color: #2f8ac7;
+}
+
+
+/* Update Button */
+
+.updateBtn {
+    background-color: #5bc0de;
+    color: white;
+    border-radius: 6px;
+}
+
+.updateBtn:hover {
+    background-color: #31b0d5;
+}
+
+
+/* Delete Button */
+
+.deleteBtn {
+    background-color: #f05b5b;
+    color: white;
+    border-radius: 6px;
+}
+
+.deleteBtn:hover {
+    background-color: #d9534f;
+}
+
+
+/* Cancel Button */
+
+.cancelBtn {
+    background-color: #e5e7eb;
+    border-radius: 6px;
+}
+
+
+/* =========================
+   CREATE BUTTON SPACING
+========================= */
+
+.createBtn {
+    margin-bottom: 15px;
+}
+/* =========================
+   TITLE ANIMATION
+========================= */
+
+.sapMTitle {
+
+    font-weight: bold;
+
+    /* Gradient text */
+    background: linear-gradient(90deg,#4aa3df,#2f8ac7,#1d6fa5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    /* Animation */
+    animation: titleFade 1.2s ease-in-out;
+}
+
+
+/* Slide + Fade animation */
+
+@keyframes titleFade {
+
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* Table Row Animation */
+
+.sapMListTblRow {
+    animation: rowFade 0.4s ease-in-out;
+}
+
+@keyframes rowFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+.sapMBtn {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sapMBtn:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+.sapMBtn {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sapMBtn:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+.sapMBtn {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sapMBtn:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+#_IDGenTitle1{
+    padding-left: 24px;
+}

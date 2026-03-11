@@ -1,0 +1,83 @@
+<mvc:View controllerName="project1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="_IDGenPage" class="sapUiContentPadding employeePage">
+
+        <customHeader>
+            <Bar id="_IDGenBar1" class="headerBar">
+                <contentMiddle>
+                    <Title id="_IDGenTitle1"
+                        text="Employee Management"
+                        class="typewriterTitle pageTitle"/>
+                </contentMiddle>
+            </Bar>
+        </customHeader>
+
+<content>
+
+    <!-- Top Toolbar -->
+    <Toolbar id="_IDGenToolbar1" class="topToolbar">
+
+        <!-- Search on left -->
+        <SearchField id="_IDGenSearchField"
+            placeholder="Search employees..."
+            width="250px"
+            liveChange="onSearchEmployee"
+            class="searchField"/>
+
+        <ToolbarSpacer id="_IDGenToolbarSpacer"/>
+
+        <!-- Create button on right -->
+        <Button
+            id="_IDGenButton"
+            text="Create Employee"
+            press="onOpenCreateDialog"
+            class="createEmployeeBtn"/>
+
+    </Toolbar>
+
+    <!-- Table -->
+    <Table id="employeeTable" inset="false" items="{/employees}" class="sapUiSmallMarginTop employeeTable">
+
+        <headerToolbar>
+            <Toolbar id="_IDGenToolbar" class="tableToolbar">
+                <Title id="_IDGenTitle" text="Employee List" class="tableTitle"/>
+            </Toolbar>
+        </headerToolbar>
+
+        <columns>
+            <Column id="_IDGenColumn1"><Text id="_IDGenText" text="Name"/></Column>
+            <Column id="_IDGenColumn2"><Text id="_IDGenText1" text="Email"/></Column>
+            <Column id="_IDGenColumn3"><Text id="_IDGenText2" text="Department"/></Column>
+        </columns>
+
+        <items>
+            <ColumnListItem id="_IDGenColumnListItem" type="Active" press=".onRowPress">
+                <cells>
+                    <Text id="_IDGenText3" text="{name}"/>
+                    <Text id="_IDGenText4" text="{email}"/>
+                    <Text id="_IDGenText5" text="{department}"/>
+                </cells>
+            </ColumnListItem>
+        </items>
+
+    </Table>
+    <Toolbar id="exportToolbar" class="sapUiSmallMarginTop">
+        <ToolbarSpacer id="_IDGenToolbarSpacer2"/>
+        <MenuButton id="exportMenuBtn" text="Export" icon="sap-icon://download">
+            <menu>
+                <Menu id="exportMenu" itemSelected="onExportSelect">
+                    <MenuItem id="exportExcel" text="Excel" key="excel" icon="sap-icon://excel-attachment" />
+                    <MenuItem id="exportPdf" text="PDF" key="pdf" icon="sap-icon://pdf-attachment" />
+                    <MenuItem id="exportWord" text="Word" key="word" icon="sap-icon://doc-attachment" />
+                </Menu>
+            </menu>
+        </MenuButton>
+    </Toolbar>
+
+</content>
+
+    </Page>
+
+</mvc:View>

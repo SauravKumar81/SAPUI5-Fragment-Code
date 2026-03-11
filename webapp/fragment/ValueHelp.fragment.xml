@@ -1,0 +1,21 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <!-- SelectDialog ek popup dialog hai jo list selection ke liye use hota hai -->
+    <!-- Is case me department select karne ke liye use kar rahe hain -->
+
+    <SelectDialog id="_IDGenSelectDialog1"
+        title="Select Department"
+        confirm="onDeptSelect">
+
+        <!-- StandardListItem ek list item represent karta hai -->
+        <!-- Ye department ki list hai jo user select kar sakta hai -->
+
+        <StandardListItem id="_IDGenStandardListItem" title="IT"/>
+        <StandardListItem id="_IDGenStandardListItem1" title="HR"/>
+        <StandardListItem id="_IDGenStandardListItem2" title="Finance"/>
+
+    </SelectDialog>
+
+</core:FragmentDefinition>
